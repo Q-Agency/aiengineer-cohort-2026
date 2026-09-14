@@ -1,0 +1,10 @@
+.env
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+data/
+eval/answers.jsonl
+eval/results.csv
+eval/results.md
+.vscode/
